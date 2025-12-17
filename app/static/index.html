@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramakant Chat</title>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="profile-pic">
+                <span>R</span>
+            </div>
+            <div class="user-info">
+                <h1 class="name">Ramakant</h1>
+                <span class="status">Online</span>
+            </div>
+            <div class="actions">
+                <button class="icon-btn">📹</button>
+                <button class="icon-btn">📞</button>
+                <button class="icon-btn">⋮</button>
+            </div>
+        </header>
+
+        <!-- Chat Area -->
+        <main class="chat-area" id="chat-area">
+            <div class="message received">
+                <div class="bubble">
+                    Aur bhai! Kya haal? 👋
+                    <span class="time">Just now</span>
+                </div>
+            </div>
+        </main>
+
+        <!-- Input Area -->
+        <footer class="input-area">
+            <button class="emoji-btn">😊</button>
+            <input type="text" id="user-input" placeholder="Message" autocomplete="off">
+            <button id="send-btn" class="send-btn">
+                <svg viewBox="0 0 24 24" width="24" height="24" class="">
+                    <path fill="currentColor" d="M1.101 21.757 23.8 12.028 1.101 2.3l.011 7.912 13.623 1.816-13.623 1.817-.011 7.912z"></path>
+                </svg>
+            </button>
+        </footer>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
